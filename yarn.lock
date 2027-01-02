@@ -2333,13 +2333,13 @@ cross-spawn@^7.0.2, cross-spawn@^7.0.3, cross-spawn@^7.0.6:
     shebang-command "^2.0.0"
     which "^2.0.1"
 
-css-has-pseudo@^8.0.2:
-  version "8.0.2"
-  resolved "https://registry.yarnpkg.com/css-has-pseudo/-/css-has-pseudo-8.0.2.tgz#595355203dea7666fc41bca6076c4ad4bb1a52fe"
-  integrity sha512-QETMa6SoTlDAa8Xou5Rnmv/28c9QnuMYMCbk3yRO1Pl6fzerXNevZA+oFFoQgxtCjch5VAQkN+gyHFlJnkV77Q==
+css-has-pseudo@^8.0.3:
+  version "8.0.3"
+  resolved "https://registry.yarnpkg.com/css-has-pseudo/-/css-has-pseudo-8.0.3.tgz#a4ecaa603159a301b50467bfeeda0f6a9f021623"
+  integrity sha512-/wGqjo+pweUM4IfCnaAqbUOriJkqJ/f9z5YPuodYdRxWQf69wAG2+vMPUZZw5JJ1DehcJit22CXWzWY4hqvC0Q==
   dependencies:
     "@csstools/selector-specificity" "^6.0.1"
-    postcss-selector-parser "^7.1.1"
+    postcss-selector-parser "^7.2.1"
     postcss-value-parser "^4.2.0"
 
 csstype@^3.2.2:
@@ -4924,7 +4924,7 @@ postcss-selector-parser@^6.1.1, postcss-selector-parser@^6.1.2:
   dependencies:
     util-deprecate "^1.0.2"
 
-postcss-selector-parser@^7.1.1:
+postcss-selector-parser@^7.2.1:
   version "7.2.1"
   resolved "https://registry.yarnpkg.com/postcss-selector-parser/-/postcss-selector-parser-7.2.1.tgz#7d53306479cfe1f40117f80aa6331e31667bc845"
   integrity sha512-GwxlMgTTXwIom+ebC7an3k6RaJDwklRQQnfiXsLPGicu8FYV/k/+1/9YY2OU2+r938H2t4X0TDxoif+HP2rjzQ==
